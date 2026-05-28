@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title -->
+    <title>Geetha HTML Program</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            background-color: #f5f5dc;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .card {
+            border: 2px solid brown;
+            width: 400px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: white;
+        }
+
+        h1 {
+            color: darkred;
+        }
+
+        img {
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Main Heading -->
+    <h1 id="main-title">Welcome Geetha</h1>
+
+    <!-- Div Container -->
+    <div class="card">
+
+        <!-- Paragraph -->
+        <p title="Introduction">
+            Hello! My name is <b>Geetha</b>. 
+            I am learning HTML basics.
+        </p>
+
+        <!-- Image -->
+        <img src="https://via.placeholder.com/200"
+             alt="Geetha Image"
+             width="200"
+             height="200">
+
+        <br><br>
+
+        <!-- Link -->
+        <a href="https://www.youtube.com" target="_blank">
+            Visit YouTube
+        </a>
+
+        <hr>
+
+        <!-- List -->
+        <h3>Geetha's Skills</h3>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Python</li>
+        </ul>
+
+        <!-- Table -->
+        <table border="1" cellpadding="8" align="center">
+            <tr>
+                <th>Name</th>
+                <th>City</th>
+            </tr>
+
+            <tr>
+                <td>Geetha</td>
+                <td>Nellore</td>
+            </tr>
+        </table>
+
+        <br>
+
+        <!-- Form -->
+        <form>
+            <label for="email">Email:</label>
+
+            <input type="email"
+                   id="email"
+                   placeholder="Enter email">
+
+            <br><br>
+
+            <button type="submit">Register</button>
+        </form>
+
+    </div>
+
+</body>
+
+</html>
